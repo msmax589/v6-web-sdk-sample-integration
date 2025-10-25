@@ -36,12 +36,19 @@ This repository contains sample integrations for PayPal's v6 Web SDK. Learn how 
    cp .env.sample .env
    ```
 3. Open the `.env` file in a text editor and add values for the `PAYPAL_SANDBOX_CLIENT_ID` and `PAYPAL_SANDBOX_CLIENT_SECRET` environment variables.
-4. To run the server, choose a server implementation from the `server` folder at the root of this repository and follow the instructions in that folder's README. For example, for Node.js run:
-   ```bash
-   cd server/node
-   npm install
-   npm start
-   ```
+4. To run the server, choose a server implementation from the `server` folder at the root of this repository and follow the instructions in that folder's README. For example:
+   - **ThinkPHP 8**
+     ```bash
+     cd server/thinkphp
+     composer install
+     composer start
+     ```
+   - **Node.js**
+     ```bash
+     cd server/node
+     npm install
+     npm start
+     ```
 5. To view the sample integration in your browser, choose a front-end implementation from the `client` folder at the root of this repository and follow the instructions in that folder's README. For example, for the one-time payments html example run:
    ```bash
    cd client/components/paypalPayments/oneTimePayment/html
