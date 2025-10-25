@@ -8,6 +8,8 @@ dist-ssr
 
 ### Node.js ###
 node_modules/
+vendor/
+server/thinkphp/runtime/
 package-lock.json
 tsconfig.tsbuildinfo
 

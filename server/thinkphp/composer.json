@@ -1,0 +1,20 @@
+{
+    "name": "paypal-examples/paypal-v6-web-sdk-thinkphp-server",
+    "description": "ThinkPHP 8 server example for the PayPal v6 Web SDK sample integration.",
+    "type": "project",
+    "require": {
+        "topthink/framework": "^8.0",
+        "guzzlehttp/guzzle": "^7.8",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "app\\\\": "app/"
+        }
+    },
+    "scripts": {
+        "start": "php -S 0.0.0.0:8000 -t public"
+    },
+    "minimum-stability": "stable",
+    "license": "MIT"
+}
